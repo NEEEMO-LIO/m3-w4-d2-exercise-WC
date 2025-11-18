@@ -1,0 +1,10 @@
+Hi Professor,
+
+While completing this assignment, I initially attempted to generate a CSR using the MMC method demonstrated in class. 
+However, the required options such as the “Certificates” folder under Personal and the “Create Custom Request…” feature were not available on my system. 
+This limitation occurred because my computer is running Windows Home Edition, which does not include the certificate enrollment components required for CSR generation through MMC. 
+These features are only available in Windows Professional or Enterprise editions.
+
+To proceed, I utilized the official Windows certreq tool to create the CSR successfully.
+
+Ningmo Liu

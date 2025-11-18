@@ -1,0 +1,20 @@
+[Version]
+Signature="$Windows NT$"
+
+[NewRequest]
+Subject = "CN=NingmoLiuWC.com, O=NingmoLiu, L=Los Angeles, S=CA, C=US"
+KeySpec = 1
+KeyLength = 2048
+Exportable = TRUE
+MachineKeySet = True
+SMIME = FALSE
+PrivateKeyArchive = FALSE
+UserProtected = FALSE
+UseExistingKeySet = FALSE
+RequestType = PKCS10
+KeyUsage = CERT_KEY_ENCIPHERMENT_KEY_USAGE | CERT_DATA_ENCIPHERMENT_KEY_USAGE
+FriendlyName = "MyCSR"
+
+[Extensions]
+2.5.29.17 = "{text}"
+_continue_ = "DNS=yourdomain.com"
